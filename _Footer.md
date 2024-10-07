@@ -9,4 +9,4 @@
 
 Follow us on [Facebook](https://facebook.com/djlarkiboy) | [Instagram](https://instagram.com/djlarkiboy)
 
-&copy; 2024 DJ Larkiboy Ljud och Ljus. All rights reserved.
+&copy; 2024 DJ Larkiboy Ljud och Ljus.
